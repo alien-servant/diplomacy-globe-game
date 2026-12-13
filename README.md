@@ -34,7 +34,11 @@ globe itself does not fetch a texture or a script from another site.
    the command log, and (for trade) changes your treasury.
 3. Press **END TURN** to advance the turn. Each new turn adds $25B of tax
    income to your treasury.
-4. In the **DISTANCES** tab, pick two capitals and calculate the
+4. Your game saves automatically in this browser: your nation, target,
+   turn, treasury, and relations are restored when you reopen the page.
+   **SAVE GAME** saves on demand; **NEW GAME** clears the saved game and
+   starts again at Turn 1 with $500B.
+5. In the **DISTANCES** tab, pick two capitals and calculate the
    great-circle distance between them. The arc is drawn on the globe.
 
 ## What works in this build
@@ -55,6 +59,10 @@ globe itself does not fetch a texture or a script from another site.
   random), and declare war (relation set to −100). Relations are shown as
   Allied, Friendly, Neutral, Hostile, or At War, with a numeric score
   from −100 to 100.
+- **Saving in the browser.** Your nation, target, turn, treasury, and
+  relations are saved automatically in this browser (local storage) after
+  every pick, action, and turn, and restored when the page is reopened.
+  **SAVE GAME** saves on demand and **NEW GAME** clears the saved game.
 - **Real distances.** Great-circle (haversine) distance between capitals,
   shown in kilometres and miles with an estimated jet time, and drawn as a
   green arc on the globe. Example: Washington, D.C. to Beijing is about
@@ -70,8 +78,9 @@ globe itself does not fetch a texture or a script from another site.
 - **No multiplayer.** There is no lobby, no other human player, and no
   server. The header says "Prototype — Single-Player", and that is what it
   is. Online multiplayer is planned for a later part.
-- **No saving.** Your nation, turn, treasury, and relations live only while
-  the page is open. Reloading the page starts again at Turn 1 with $500B.
+- **No cloud or multi-device saving.** The saved game lives only in the
+  browser it was saved in, on that one device. There is no account, no
+  server copy, and no way to move a saved game to another browser.
 - **No AI opponents, armies, or fleets.** Other nations do not take turns
   or move units. There is no combat beyond declaring war and the relation
   score changing.
@@ -89,5 +98,5 @@ globe itself does not fetch a texture or a script from another site.
 ## Planned next steps
 
 These are planned, not present: online multiplayer lobby, armies/fleet
-movement, turn-based AI nations, saving a game in the browser, letting
-every roster nation be picked, and a recorded trailer video.
+movement, turn-based AI nations, letting every roster nation be picked,
+and a recorded trailer video.
