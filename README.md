@@ -33,7 +33,9 @@ globe itself does not fetch a texture or a script from another site.
    war. Each action changes your relation with that nation, is written to
    the command log, and (for trade) changes your treasury.
 3. Press **END TURN** to advance the turn. Each new turn adds $25B of tax
-   income to your treasury.
+   income, plus $5B for every nation that is Friendly or Allied with you,
+   minus $5B for every Hostile nation and $15B for every nation you are at
+   war with. The command log shows the breakdown each turn.
 4. Your game saves automatically in this browser: your nation, target,
    turn, treasury, and relations are restored when you reopen the page.
    **SAVE GAME** saves on demand; **NEW GAME** clears the saved game and
@@ -53,12 +55,17 @@ globe itself does not fetch a texture or a script from another site.
   Palestine) are named in the full roster. The 147 beyond the 48 plotted
   nations appear by name only and cannot be picked yet.
 - **Turns and treasury.** You start on Turn 1 with $500B. Ending a turn
-  adds $25B. A trade deal adds $40B and improves relations by 15.
+  adds $25B of tax, plus $5B per Friendly/Allied nation, minus $5B per
+  Hostile nation and $15B per war, so relations change your income every
+  turn. A trade deal adds $40B and improves relations by 15.
 - **Diplomacy actions.** Alliance (+35 relation), trade deal (+15 relation,
   +$40B), sanction (−25 relation), spy mission (succeeds or is exposed, at
   random), and declare war (relation set to −100). Relations are shown as
   Allied, Friendly, Neutral, Hostile, or At War, with a numeric score
-  from −100 to 100.
+  from −100 to 100. The arc on the globe to your target changes color with
+  the relation: green for Friendly/Allied, cyan for Neutral, amber for
+  Hostile, and red for At War. The Diplomacy tab also shows what that
+  nation adds to or costs your treasury each turn.
 - **Saving in the browser.** Your nation, target, turn, treasury, and
   relations are saved automatically in this browser (local storage) after
   every pick, action, and turn, and restored when the page is reopened.
